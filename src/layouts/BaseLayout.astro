@@ -1,0 +1,14 @@
+---
+const { title } = Astro.props
+const pageTitle: string = title ?? 'Repro'
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{pageTitle}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

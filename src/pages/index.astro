@@ -1,0 +1,10 @@
+---
+export const prerender = false
+
+import BaseLayout from '@/layouts/BaseLayout.astro'
+import Hello from '@/components/Hello.vue'
+---
+
+<BaseLayout title="Home">
+  <Hello name="World" client:load />
+</BaseLayout>
